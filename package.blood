@@ -1,0 +1,5 @@
+Package {
+    name: "bloodmon"
+    version: "0.1.0"
+    entry: "bloodmon.main"
+}
